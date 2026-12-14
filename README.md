@@ -1,8 +1,8 @@
-# Hi, I'm Kate Nikitina 👋
+# Hi, I'm Kate Nikitina 
 
 Data scientist with a background in statistics, focused on turning raw real-world data into clear, defensible answers. I like projects where the modelling is careful (proper validation, honest uncertainty) and the results are explained in plain language.
 
-🔍 **Open to data scientist and data analyst roles** · 📍 USA · [LinkedIn](https://www.linkedin.com/in/kate-nikitina-b13777111)
+USA · [LinkedIn](https://www.linkedin.com/in/kate-nikitina-b13777111)
 
 ## Featured projects
 
@@ -24,6 +24,7 @@ Data scientist with a background in statistics, focused on turning raw real-worl
 ## Toolkit
 
 - **Languages:** Python, R, SQL
-- **Modelling:** regression, GLMs, tree ensembles (XGBoost, LightGBM), time-series forecasting, clustering, topic models, word embeddings
-- **Statistics:** A/B testing and power analysis, hypothesis testing, bootstrap, Bayesian inference, conformal prediction, multiple-comparison corrections
-- **Tools:** pandas, scikit-learn, statsmodels, DuckDB, SHAP, pytest, tidyverse, ggplot2, Jupyter, Git
+- **Modelling:** linear and logistic regression (binary, nominal, ordinal), GLMs, regularization (ridge, LASSO), SVMs (linear/RBF), random forests and tree ensembles (XGBoost, LightGBM), clustering, time-series forecasting (ARIMA, LSTM), neural networks (CNN, RNN/LSTM, autoencoders/VAEs, Transformers), anomaly detection (SVDD), text classification, topic models (LDA), word embeddings, LLMs; hyperparameter tuning and model evaluation (AUC-ROC, precision/recall, RMSE, MAE)
+- **Statistics:** A/B testing and power analysis, hypothesis testing, cross-validation (stratified k-fold), bootstrap, Monte Carlo simulation, Bayesian inference and MCMC, regression diagnostics, spatial and spatio-temporal statistics, queueing models, optimization (gradient descent, SGD, Newton-Raphson, IRLS), conformal prediction, multiple-comparison corrections
+- **Python / R Libraries:** pandas, NumPy, SciPy, scikit-learn, statsmodels, XGBoost, SHAP, Matplotlib, seaborn, tqdm; tidyverse (dplyr, ggplot2), yardstick, caret, xgboost
+- **Tools:** DuckDB, pytest, Jupyter, Git
