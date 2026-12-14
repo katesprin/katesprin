@@ -1,6 +1,6 @@
 # Hi, I'm Kate Nikitina 👋
 
-Data scientist with a background in statistics, focused on turning messy real-world data into clear, defensible answers. I like projects where the modelling is careful (proper validation, honest uncertainty) and the results are explained in plain language.
+Data scientist with a background in statistics, focused on turning raw real-world data into clear, defensible answers. I like projects where the modelling is careful (proper validation, honest uncertainty) and the results are explained in plain language.
 
 🔍 **Open to data scientist and data analyst roles** · 📍 USA · [LinkedIn](https://www.linkedin.com/in/kate-nikitina-b13777111)
 
