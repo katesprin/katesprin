@@ -15,7 +15,7 @@ Data scientist with a background in statistics, focused on turning messy real-wo
 
 ## Toolkit
 
-**Languages:** Python, R
-**Modelling:** regression, GLMs, tree ensembles (XGBoost), clustering, topic models, word embeddings
-**Statistics:** hypothesis testing, confidence intervals, cross-validation, multiple-comparison corrections
-**Tools:** pandas, scikit-learn, statsmodels, gensim, SHAP, tidyverse, ggplot2, Jupyter, Git
+- **Languages:** Python, R
+- **Modelling:** regression, GLMs, tree ensembles (XGBoost), clustering, topic models, word embeddings
+- **Statistics:** hypothesis testing, confidence intervals, cross-validation, multiple-comparison corrections
+- **Tools:** pandas, scikit-learn, statsmodels, gensim, SHAP, tidyverse, ggplot2, Jupyter, Git
