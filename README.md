@@ -8,7 +8,6 @@ Data scientist with a background in statistics, focused on turning raw real-worl
 
 | Project | What it shows | Stack |
 |---|---|---|
-| **[Airbnb price estimator app](https://github.com/katesprin/airbnb-price-app)** | Interactive Streamlit app: XGBoost price estimate with a calibrated range, SHAP explanations and comparable listings; tested end to end | Python · Streamlit · XGBoost · pytest |
 | **[Electricity load forecasting](https://github.com/katesprin/pjm-load-forecasting)** | Day-ahead hourly demand for a 30 GW grid region: leakage-safe features, LightGBM 18% better than baseline, 5-year backtest, conformal intervals | Python · LightGBM · scikit-learn |
 | **[A/B test: mobile game gate](https://github.com/katesprin/cookie-cats-ab-test)** | 90k-player experiment: sample ratio mismatch check, power analysis, frequentist + bootstrap + Bayesian inference, sensitivity analysis, recommendation | Python · SciPy · statsmodels |
 | **[E-commerce analytics in SQL](https://github.com/katesprin/olist-sql-analysis)** | 100k orders: eight business questions with CTEs, window functions, cohorts and RFM; late deliveries drive a third of bad reviews | SQL (DuckDB) · Python |
@@ -27,4 +26,4 @@ Data scientist with a background in statistics, focused on turning raw real-worl
 - **Languages:** Python, R, SQL
 - **Modelling:** regression, GLMs, tree ensembles (XGBoost, LightGBM), time-series forecasting, clustering, topic models, word embeddings
 - **Statistics:** A/B testing and power analysis, hypothesis testing, bootstrap, Bayesian inference, conformal prediction, multiple-comparison corrections
-- **Tools:** pandas, scikit-learn, statsmodels, DuckDB, Streamlit, SHAP, pytest, tidyverse, ggplot2, Jupyter, Git
+- **Tools:** pandas, scikit-learn, statsmodels, DuckDB, SHAP, pytest, tidyverse, ggplot2, Jupyter, Git
