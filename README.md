@@ -8,7 +8,7 @@ USA · [LinkedIn](https://www.linkedin.com/in/kate-nikitina-b13777111)
 
 | Project | What it shows | Stack |
 |---|---|---|
-| **[Espresso machine reviews (NLP)](https://github.com/katesprin/Text-Analytics)** · [🚀 live app](https://coffee-review-analyzer.streamlit.app/) | 117k Amazon reviews: LDA topic modelling, Word2Vec / fastText / GloVe vs TF-IDF with corrected significance tests, price-tier regression, plus an interactive review analyzer | Python · scikit-learn · gensim · Streamlit |
+| **[Espresso machine reviews (NLP)](https://github.com/katesprin/Text-Analytics)** · [🚀 live app](https://coffee-review-analyzer.streamlit.app/) | 117k Amazon reviews: LDA topics, embeddings vs TF-IDF, a **fine-tuned DistilRoBERTa** (macro-F1 0.65 → 0.74) and a **zero-shot LLM** (Qwen2.5), price-tier regression, plus an interactive review analyzer | Python · Transformers · PyTorch · gensim · Streamlit |
 | **[Electricity load forecasting](https://github.com/katesprin/pjm-load-forecasting)** | Day-ahead hourly demand for a 30 GW grid region: leakage-safe features, LightGBM 18% better than baseline, 5-year backtest, conformal intervals | Python · LightGBM · scikit-learn |
 | **[A/B test: mobile game gate](https://github.com/katesprin/cookie-cats-ab-test)** | 90k-player experiment: sample ratio mismatch check, power analysis, frequentist + bootstrap + Bayesian inference, sensitivity analysis, recommendation | Python · SciPy · statsmodels |
 | **[E-commerce analytics in SQL](https://github.com/katesprin/olist-sql-analysis)** | 100k orders: eight business questions with CTEs, window functions, cohorts and RFM; late deliveries drive a third of bad reviews | SQL (DuckDB) · Python |
